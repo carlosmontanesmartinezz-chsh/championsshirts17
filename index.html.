@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChampionsShirts</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+
+            background-color: #f7f7f7;
+            color: #333;
+        }
+        header {
+            background: #001d3d;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #003566;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #ffd60a;
+        }
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #001d3d;
+        }
+        .camisetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            text-align: center;
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        /* Estilos del formulario */
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            max-width: 500px;
+            margin: auto;
+        }
+        form label {
+            display: block;
+            margin: 10px 0 5px;
+            font-weight: bold;
+        }
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+        form button {
+            background: #003566;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        form button:hover {
+            background: #ffd60a;
+            color: black;
+        }
+        footer {
+            background: #001d3d;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado -->
+    <header>
+        <h1>ChampionsShirts</h1>
+        <p>Réplicas de camisetas de fútbol de la mejor calidad</p>
+    </header>
+
+    <!-- Menú -->
+    <nav>
+        <a href="#camisetas">Camisetas</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#faq">Preguntas</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Sección camisetas -->
+    <section id="camisetas">
+        <h2>Camisetas por jugador</h2>
+        <div class="camisetas">
+            <div class="card">
+                <img src="imagen1.jpg" alt="Camiseta Jugador 1">
+                <h3>Jugador 1</h3>
+                <p>Camiseta Equipo X</p>
+            </div>
+            <div class="card">
+                <img src="imagen2.jpg" alt="Camiseta Jugador 2">
+                <h3>Jugador 2</h3>
+                <p>Camiseta Equipo Y</p>
+            </div>
+            <div class="card">
+                <img src="imagen3.jpg" alt="Camiseta Jugador 3">
+                <h3>Jugador 3</h3>
+                <p>Camiseta Equipo Z</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonios -->
+    <section id="testimonios">
+        <h2>Testimonios</h2>
+        <div class="card">
+            <p>"Muy buena calidad, parecen originales!"</p>
+            <p><strong>- Cliente satisfecho</strong></p>
+        </div>
+        <div class="card">
+            <p>"Entrega rápida y camisetas espectaculares."</p>
+            <p><strong>- Aficionado</strong></p>
+        </div>
+    </section>
+
+    <!-- Preguntas frecuentes -->
+    <section id="faq">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="card">
+            <h4>¿Son originales las camisetas?</h4>
+            <p>No, son réplicas de alta calidad.</p>
+        </div>
+        <div class="card">
+            <h4>¿Hacen envíos internacionales?</h4>
+            <p>Sí, enviamos a todo el mundo.</p>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Escríbenos y te responderemos lo antes posible:</p>
+        <form action="mailto:tu-correo@ejemplo.com" method="post" enctype="text/plain">
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required>
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="mensaje">Mensaje:</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2025 ChampionsShirts - Réplicas de camisetas de fútbol</p>
+    </footer>
+
+</body>
+</html>
